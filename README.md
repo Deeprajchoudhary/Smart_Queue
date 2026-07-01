@@ -44,8 +44,7 @@ A **full-stack Smart Token Queue System** for medical stores that lets users boo
 
 ---
 
-## 🛠 Requirements
-
+## 🛠 Requirementsa 
 * Node.js (**v18+ recommended**)
 * npm
 * MongoDB (local or hosted)
